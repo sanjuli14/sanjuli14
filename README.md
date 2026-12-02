@@ -1,4 +1,4 @@
-<h1 align="left"><strong>Hey 👋 que tal?</strong></h1>
+<h1 align="left"><strong>Hola 👋</strong></h1>
 
 ###
 
@@ -10,6 +10,6 @@
 
 ###
 
-<p align="left">✨ Desarrollando hace tres años años <br><br>📚 Ing Ciencias Informaticas<br><br> 🧠 Uso de Bibliotecas y Librerías <br><br>🆓 Inglés B1</p>
+<p align="left">✨ Desarrollando hace cuatro años años <br><br>📚 Ing Ciencias Informaticas<br><br> 🧠 Uso de Bibliotecas y Librerías <br><br>🆓 Inglés B1</p>
 
 ###
